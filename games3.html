@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Charset & Viewport (always first) -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Basic SEO -->
+  <title>Games | Free PC Games Download</title>
+  <meta name="description" content="HTR Games Store offers 100% free PC games with a dark gaming theme. Download the latest action, adventure, racing, shooting, and survival games with no cost.">
+  <meta name="keywords" content="free pc games, HTR Games Store, download pc games, free action games, free adventure games, racing games, shooting games, survival games">
+  <meta name="author" content="HTR Games Store">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="en">
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://htrgamestore.iceiy.com/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+  <!-- Open Graph / Facebook / Discord -->
+  <meta property="og:title" content="HTR Games Store | Free PC Games Download">
+  <meta property="og:description" content="Download free PC games from HTR Games Store. Enjoy action, racing, and adventure titles with a dark gaming style.">
+  <meta property="og:url" content="https://htrgamestore.iceiy.com/">
+  <meta property="og:site_name" content="HTR Games Store">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://htrgamestore.iceiy.com/images/htr-banner.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HTR Games Store | Free PC Games Download">
+  <meta name="twitter:description" content="Download free PC games with no cost at HTR Games Store. Dark gaming theme, action & adventure titles.">
+  <meta name="twitter:image" content="https://htrgamestore.iceiy.com/images/htr-banner.jpg">
+
+  <!-- Schema Markup (JSON-LD for Google) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Website",
+    "name": "HTR Games Store",
+    "url": "https://htrgamestore.iceiy.com/",
+    "description": "HTR Games Store provides free downloadable PC games with a modern dark gaming design.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "HTR Games Store"
+    }
+  }
+  </script>
+  <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+       <script>
+document.addEventListener("DOMContentLoaded", () => {
+  const searchBar = document.getElementById("search-bar");
+  const gameCards = document.querySelectorAll(".game-card");
+
+  searchBar.addEventListener("input", function() {
+    const query = this.value.toLowerCase();
+
+    gameCards.forEach(card => {
+      const title = card.querySelector("h3").textContent.toLowerCase();
+      const tags = card.getAttribute("data-tags").toLowerCase();
+
+      if (title.includes(query) || tags.includes(query)) {
+        card.style.display = "block";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  });
+});
+</script>
+        <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">HTR Games Store</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="games.html">Games</a></li>
+    <li><a href="about.html">About</a></li>
+  </ul>
+    <div class="search-container">
+    <input type="text" id="search-bar" placeholder="🔍 Search games..."> 
+</nav>
+ <!-- PAGINATION -->
+  <div class="pagination">
+    <a href="games2.html" >2</a>
+    <a href="games3.html">3</a>
+    <a href="games4.html">4</a>
+    <a href="games5.html">5</a>
+    </div>
+    <!-- Footer -->
+  <footer class="footer">
+  <div class="footer-content">
+    <p>&copy; 2025 HTR Games Store. All Rights Reserved.</p>
+     </div>
+  </body>
+</html>
